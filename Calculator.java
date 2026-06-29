@@ -27,7 +27,7 @@ class Calculator{
                 result = num1 * num2;
                 break;
             case '/':
-                if (num2 != 0) {
+                if (num1 != 0) {
                     result = num2 / num1;
                 } else {
                     System.out.println("Error: Division by zero");
